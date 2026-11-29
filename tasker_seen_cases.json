@@ -2498,5 +2498,45 @@
     "title": "電子紙相框機構設計與3D列印打樣",
     "first_seen": "2026-11-27T21:52:01.234716+00:00",
     "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26112515GIPR62": {
+    "title": "壓力感測器無線顯示鋁盒整合",
+    "first_seen": "2026-11-29T18:32:40.664513+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26112510YSSS84": {
+    "title": "西門子PLC程式修改",
+    "first_seen": "2026-11-29T18:32:41.210424+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26112721LNDF86": {
+    "title": "新北市弱電工程施工",
+    "first_seen": "2026-11-29T18:32:41.733470+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26112621BHXU70": {
+    "title": "機械設備組合圖拆零件圖",
+    "first_seen": "2026-11-29T18:32:42.256683+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26112600TNYN47": {
+    "title": "YOURLS公開縮網址網站建置",
+    "first_seen": "2026-11-29T18:32:42.826216+00:00",
+    "relevant": true
+  },
+  "https://www.tasker.com.tw/cases/TK26112516UFVH78": {
+    "title": "架設網站",
+    "first_seen": "2026-11-29T18:32:43.367993+00:00",
+    "relevant": true
+  },
+  "https://www.tasker.com.tw/cases/TK26112500TRNP54": {
+    "title": "爬蟲自動化－資料爬取",
+    "first_seen": "2026-11-29T18:32:43.949764+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26112500FTXX45": {
+    "title": "會計記帳需求",
+    "first_seen": "2026-11-29T18:32:44.549135+00:00",
+    "relevant": false
   }
 }
