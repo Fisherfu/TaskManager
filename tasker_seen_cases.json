@@ -2578,5 +2578,45 @@
     "title": "五層透天網路監視器現場設定",
     "first_seen": "2026-12-04T17:44:41.343834+00:00",
     "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26120317SONI81": {
+    "title": "工控板韌體開發",
+    "first_seen": "2026-12-06T22:38:58.437178+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26120302NGRM96": {
+    "title": "幫忙把開源專案做成實體",
+    "first_seen": "2026-12-06T22:38:59.033549+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26120223LXJT38": {
+    "title": "我想作一個AI支援BI的小網站",
+    "first_seen": "2026-12-06T22:38:59.676947+00:00",
+    "relevant": true
+  },
+  "https://www.tasker.com.tw/cases/TK26120618TVMB93": {
+    "title": "AI工作站硬體組裝",
+    "first_seen": "2026-12-06T22:39:00.255441+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26120309WIDP70": {
+    "title": "wordpress 網站內容修改",
+    "first_seen": "2026-12-06T22:39:00.832666+00:00",
+    "relevant": true
+  },
+  "https://www.tasker.com.tw/cases/TK26120308MHAF85": {
+    "title": "架設企業網站",
+    "first_seen": "2026-12-06T22:39:01.443216+00:00",
+    "relevant": true
+  },
+  "https://www.tasker.com.tw/cases/TK26120214UUNQ68": {
+    "title": "弱點掃描",
+    "first_seen": "2026-12-06T22:39:02.007565+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26120211EDHO48": {
+    "title": "水上遙控玩具機構設計",
+    "first_seen": "2026-12-06T22:39:02.652695+00:00",
+    "relevant": false
   }
 }
