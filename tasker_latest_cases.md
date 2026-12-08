@@ -1,19 +1,17 @@
 # Tasker 新案件追蹤與投案建議
 
-更新時間: 2026-12-08 12:55 (Asia/Taipei)
+更新時間: 2026-12-09 00:15 (Asia/Taipei)
 
-## 1. 網頁網站架設
-- **案件連結**: [https://www.tasker.com.tw/cases/TK26120512QQRW06](https://www.tasker.com.tw/cases/TK26120512QQRW06)
+## 1. 一頁式網站／Landing Page
+- **案件連結**: [https://www.tasker.com.tw/cases/TK26120812KZMX72](https://www.tasker.com.tw/cases/TK26120812KZMX72)
 - **執行地點**: 可遠端
 - **預算金額**: 預算詳談
 - **命中分類**: web
 
 ### 需求說明
 ```text
-網頁網站架設
-需求：
-簡單照片，文字，
-自……..
+我正在尋求專家可以提供一頁式網站／Landing Page相關服務，服務內容
+請參考：<a href='https://www.tasker.com.tw/workroom/thisway-studio/……..
 ```
 
 ### 建議投案策略 & 提案信範本
@@ -21,7 +19,7 @@
 
 **提案信範本**：
 ```text
-您好，我是 Fisherfu 開發團隊，專注於客製化網頁系統與電商建置。針對您的「網頁網站架設」，我們能為您提供：
+您好，我是 Fisherfu 開發團隊，專注於客製化網頁系統與電商建置。針對您的「一頁式網站／Landing Page」，我們能為您提供：
 1. 客製化網頁與後台管理系統（採用企業級 Django 框架，內建高安全防護）。
 2. PC/平板響應式介面（RWD）設計，前後台皆可負責。
 3. 部署於雲端平台，實現一鍵自動化部署，並提供 1 年保固。
