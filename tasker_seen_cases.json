@@ -2673,5 +2673,20 @@
     "title": "到府 AI 導入可行性診斷",
     "first_seen": "2026-12-12T20:57:21.504622+00:00",
     "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26120915KTBN16": {
+    "title": "我要製作一個可定時的吹氣裝置",
+    "first_seen": "2026-12-14T01:14:25.384941+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26120910IOPX94": {
+    "title": "【專案接案／階段性委託】（智能餐飲設備）FTP Server 建置與資安設定工程師",
+    "first_seen": "2026-12-14T01:14:25.955861+00:00",
+    "relevant": true
+  },
+  "https://www.tasker.com.tw/cases/TK26121011USJY24": {
+    "title": "仿真人AI廣告影片製作",
+    "first_seen": "2026-12-14T01:14:26.552037+00:00",
+    "relevant": false
   }
 }
