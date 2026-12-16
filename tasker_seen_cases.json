@@ -2688,5 +2688,20 @@
     "title": "仿真人AI廣告影片製作",
     "first_seen": "2026-12-14T01:14:26.552037+00:00",
     "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26121614HWBS58": {
+    "title": "AI 短影音製作（15～60 秒）",
+    "first_seen": "2026-12-16T06:20:42.936356+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26121611XVZI59": {
+    "title": "光學模擬與相機評估諮詢",
+    "first_seen": "2026-12-16T06:20:43.456308+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26121303QCWF25": {
+    "title": "網站架設－電商網站",
+    "first_seen": "2026-12-16T06:20:43.955101+00:00",
+    "relevant": true
   }
 }
