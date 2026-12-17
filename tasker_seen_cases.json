@@ -2708,5 +2708,10 @@
     "title": "系統整合",
     "first_seen": "2026-12-17T11:28:10.401009+00:00",
     "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26121500AJNS33": {
+    "title": "會計記帳需求",
+    "first_seen": "2026-12-17T17:18:07.732150+00:00",
+    "relevant": false
   }
 }
