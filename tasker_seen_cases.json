@@ -2738,5 +2738,15 @@
     "title": "資安風險評估",
     "first_seen": "2026-12-20T19:49:00.595692+00:00",
     "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26121823UVDL39": {
+    "title": "光學模擬分析",
+    "first_seen": "2026-12-21T19:40:44.564722+00:00",
+    "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26121817TNLM10": {
+    "title": "短影音拍攝需求",
+    "first_seen": "2026-12-21T19:40:45.216043+00:00",
+    "relevant": false
   }
 }
