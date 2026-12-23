@@ -2758,5 +2758,10 @@
     "title": "修改耳機電路板",
     "first_seen": "2026-12-23T08:38:41.178507+00:00",
     "relevant": false
+  },
+  "https://www.tasker.com.tw/cases/TK26122021FHOY26": {
+    "title": "委託專員操作Manus",
+    "first_seen": "2026-12-23T16:19:47.986150+00:00",
+    "relevant": false
   }
 }
