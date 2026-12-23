@@ -2753,5 +2753,10 @@
     "title": "網站系統資安審查與複審",
     "first_seen": "2026-12-22T08:42:33.343481+00:00",
     "relevant": true
+  },
+  "https://www.tasker.com.tw/cases/TK26122302EUKR45": {
+    "title": "修改耳機電路板",
+    "first_seen": "2026-12-23T08:38:41.178507+00:00",
+    "relevant": false
   }
 }
